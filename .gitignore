@@ -1,0 +1,32 @@
+# Secrets
+.env
+local/.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Evaluation outputs
+scripts/results/raw/*.jsonl
+scripts/results/raw/*.log
+scripts/results/raw/*.summary.json
+results/raw/*.jsonl
+results/raw/*.log
+results/raw/*.summary.json
+scripts/cache/
+scripts/__pycache__/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# HuggingFace cache
+~/.cache/huggingface/
