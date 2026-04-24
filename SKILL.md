@@ -168,9 +168,8 @@ results/
 
 ## 参考资料
 
-- 北大 One-Eval：https://github.com/OpenDCAI/One-Eval
-- 本 skill GitHub：https://github.com/OrangeViolin/01fish-llm-radar （待建）
-- 01fish 公众号《北大开源 One-Eval，我跑完国内 9 大厂 19 个模型横评》（demo 应用）
+- 北大 One-Eval（上游 benchmark 配置来源）：https://github.com/OpenDCAI/One-Eval
+- 本 skill GitHub：https://github.com/OrangeViolin/01fish-llm-radar
 
 ---
 

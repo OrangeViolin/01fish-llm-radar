@@ -21,7 +21,7 @@
 - **GSM8K / HumanEval** 已经是"送分题"，60%+ 题目所有模型都做对，区分度接近 0
 - **MMLU-Pro / MATH** 才是真有区分度的 benchmark（分差 36 分 / 21 分）
 
-完整报告：[blog post](https://mp.weixin.qq.com/s/TODO) / [原始数据](./demo/report.md)
+完整评测报告与原始数据均以 Markdown + JSONL 形式保存在本地 `results/` 目录，可复现也可自行扩展。
 
 ---
 
@@ -137,7 +137,7 @@ python runner.py --model custom/my-model --bench gsm8k --n 50
 - 稳定性（截断率 / API 失败率）
 - 送分题比例（benchmark 失效信号）
 
-完整示例：[demo/report.md](./demo/report.md)
+产出物位于 `results/report.md` 和 `results/raw/*`，可直接复现或二次分析。
 
 ---
 
@@ -168,4 +168,4 @@ MIT
 ---
 
 **作者**：01fish（鱼头头）
-**Contact**：[公众号 @01fish](https://mp.weixin.qq.com/s/TODO) / GitHub Issues
+**反馈**：GitHub Issues
